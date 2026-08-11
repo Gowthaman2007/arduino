@@ -1,0 +1,1 @@
+Upload arduino_smart_control.ino, then serve index.html over HTTPS or localhost and use Chrome/Edge. One LED D13, HC-SR04 TRIG D9/ECHO D10, servo D11, 9600 baud. Light is manual; distance <5cm moves servo to 45°, otherwise 0°.
